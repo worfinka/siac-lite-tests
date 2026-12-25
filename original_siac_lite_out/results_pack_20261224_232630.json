@@ -1,0 +1,55 @@
+{
+  "test": "pack",
+  "timestamp": "20261224_232630",
+  "results": [
+    {
+      "name": "melody",
+      "path": "siac_lite_out\\melody.siac",
+      "size": 1229,
+      "entries": [
+        "header.json",
+        "synth/synth.py",
+        "midi/events.json",
+        "params.json",
+        "integrity.sha256"
+      ]
+    },
+    {
+      "name": "chords",
+      "path": "siac_lite_out\\chords.siac",
+      "size": 1219,
+      "entries": [
+        "header.json",
+        "synth/synth.py",
+        "midi/events.json",
+        "params.json",
+        "integrity.sha256"
+      ]
+    },
+    {
+      "name": "dense",
+      "path": "siac_lite_out\\dense.siac",
+      "size": 1377,
+      "entries": [
+        "header.json",
+        "synth/synth.py",
+        "midi/events.json",
+        "params.json",
+        "integrity.sha256"
+      ]
+    },
+    {
+      "name": "chords_reserve",
+      "path": "siac_lite_out\\chords_reserve.siac",
+      "size": 824885,
+      "entries": [
+        "header.json",
+        "synth/synth.py",
+        "midi/events.json",
+        "params.json",
+        "reserve/reserve_sample.wav",
+        "integrity.sha256"
+      ]
+    }
+  ]
+}

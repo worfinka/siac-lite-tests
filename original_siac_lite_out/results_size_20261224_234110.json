@@ -1,0 +1,42 @@
+{
+  "test": "size",
+  "timestamp": "20261224_234110",
+  "results": [
+    {
+      "name": "melody",
+      "duration_s": 4.5,
+      "siac": 1229,
+      "wav": 396944,
+      "flac": 62495,
+      "siac_vs_wav": 0.0031,
+      "siac_vs_flac": 0.0197
+    },
+    {
+      "name": "chords",
+      "duration_s": 4.5,
+      "siac": 1219,
+      "wav": 396944,
+      "flac": 235200,
+      "siac_vs_wav": 0.0031,
+      "siac_vs_flac": 0.0052
+    },
+    {
+      "name": "dense",
+      "duration_s": 3.75,
+      "siac": 1377,
+      "wav": 330794,
+      "flac": 167741,
+      "siac_vs_wav": 0.0042,
+      "siac_vs_flac": 0.0082
+    },
+    {
+      "name": "chords_reserve",
+      "duration_s": 10.0,
+      "siac": 824885,
+      "wav": 882044,
+      "flac": 767730,
+      "siac_vs_wav": 0.9352,
+      "siac_vs_flac": 1.0744
+    }
+  ]
+}

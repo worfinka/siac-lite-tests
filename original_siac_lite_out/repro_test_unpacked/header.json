@@ -1,0 +1,13 @@
+{
+  "magic": "SIAC",
+  "version": "0.1-demo",
+  "seed": 42,
+  "format_note": "Demo: events as JSON, synth as Python stub. Full SIAC: MIDI 2.0/UMP events, WASM synth, binary sections.",
+  "toc": {
+    "synth": "synth/synth.py",
+    "midi": "midi/events.json",
+    "params": "params.json",
+    "reserve": [],
+    "integrity": "integrity.sha256"
+  }
+}

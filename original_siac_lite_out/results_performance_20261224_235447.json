@@ -1,0 +1,34 @@
+{
+  "test": "performance",
+  "timestamp": "20261224_235447",
+  "results": [
+    {
+      "voices": 1,
+      "events": 2,
+      "render_s": 0.0029,
+      "audio_s": 2.5,
+      "rtf": 0.001
+    },
+    {
+      "voices": 4,
+      "events": 8,
+      "render_s": 0.0071,
+      "audio_s": 2.5,
+      "rtf": 0.003
+    },
+    {
+      "voices": 16,
+      "events": 32,
+      "render_s": 0.0214,
+      "audio_s": 2.5,
+      "rtf": 0.009
+    },
+    {
+      "voices": 32,
+      "events": 64,
+      "render_s": 0.0313,
+      "audio_s": 2.5,
+      "rtf": 0.013
+    }
+  ]
+}

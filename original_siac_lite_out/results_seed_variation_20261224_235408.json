@@ -1,0 +1,12 @@
+{
+  "test": "seed_variation",
+  "timestamp": "20261224_235408",
+  "results": {
+    "hashes": {
+      "42": "9719c71eaef0ad10d8681868798ee6ee435312ef4f4a19c25cebaeb4dabec938",
+      "43": "36cf7c944675035b0b5e2077c69ee75ed3be452bdd37a0c5890226af93e8c91d",
+      "999": "bf40eb6d3f882e2c61916975f6b4ac2cd73434291c0d6ed6e0708759c1ae3f82"
+    },
+    "all_differ": true
+  }
+}

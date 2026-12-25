@@ -1,0 +1,11 @@
+{
+  "test": "reproducibility",
+  "timestamp": "20261224_234432",
+  "results": {
+    "hash1": "9719c71eaef0ad10d8681868798ee6ee435312ef4f4a19c25cebaeb4dabec938",
+    "hash2": "9719c71eaef0ad10d8681868798ee6ee435312ef4f4a19c25cebaeb4dabec938",
+    "same": true,
+    "roundtrip_hash": "9719c71eaef0ad10d8681868798ee6ee435312ef4f4a19c25cebaeb4dabec938",
+    "roundtrip_same": true
+  }
+}
